@@ -1,0 +1,1 @@
+The map is optimized to be embedded on many webpages! Just try it out  https://blog.vonmorgen.org/iframes/
