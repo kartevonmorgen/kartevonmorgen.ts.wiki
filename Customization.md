@@ -24,8 +24,3 @@ predefined set of tags, which is shown like categories:
 - as a checkbox-list below the search-field (in the filter area) [#68](https://github.com/kartevonmorgen/kartevonmorgen.ts/issues/68)
 - as a dropdown in the tags field while editing
 - as a checkbox-list above the tagfield while editing [#760](https://github.com/kartevonmorgen/kartevonmorgen/issues/760)
-
-## How to Customize
-- Styles
-- Dropdown in the searchbar
-- Checkbox-list in the search filter area and forms
