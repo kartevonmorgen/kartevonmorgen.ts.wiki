@@ -1,7 +1,7 @@
 It's possible to facilitate the search options by providing a set of tags as checkboxes. These checkboxes render at the search filter area and the add/edit entity forms. The data for the checkboxes from a configurable CSV file.
 
 ## File Directory
-[Please check How to customize: structure directories](https://github.com/kartevonmorgen/kartevonmorgen.ts/wiki/How-to-customize:-structure-directories#checkboxes)
+Please check [How to customize: structure directories](https://github.com/kartevonmorgen/kartevonmorgen.ts/wiki/How-to-customize:-structure-directories#checkboxes)
 
 ## Sample File
 [A sample file for the checkboxes CSV](https://github.com/kartevonmorgen/kartevonmorgen.ts/blob/develop/public/projects/main/checkboxes/main-checkboxes.csv)
