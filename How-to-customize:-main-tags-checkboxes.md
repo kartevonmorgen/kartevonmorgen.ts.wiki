@@ -14,7 +14,8 @@ It's possible to facilitate the search options by providing a set of tags as che
 
 ## Image Preview
 ![Checkboxes in the search filters](https://user-images.githubusercontent.com/7106251/144588320-f6ac7faf-9a1d-4a8b-83a2-626597ff11e7.png)
-![Checkboxes in the forms]([Screenshot from 2021-12-03 14-01-18](https://user-images.githubusercontent.com/7106251/144588337-1714d6d4-ecfa-4fd0-9bdf-3f43c5f3f090.png)
+
+![Checkboxes in the forms](https://user-images.githubusercontent.com/7106251/144588337-1714d6d4-ecfa-4fd0-9bdf-3f43c5f3f090.png)
 
 ## Technical Discussion
 Issue [#760](https://github.com/kartevonmorgen/kartevonmorgen/issues/760)
