@@ -1,4 +1,3 @@
-# How to: structure directories for customization
 To manage Karte von Morgen well-structured we keep all of data related to a project will be under directories with the name of the project
 
 ## Styles
