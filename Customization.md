@@ -8,7 +8,7 @@ The general style of project is defined under [styles directory](https://github.
 
 ### Predefined Tags
 predefined set of tags, which is shown like categories:
-- as a dropdown in the search bar [#364](https://github.com/kartevonmorgen/kartevonmorgen/issues/364) and [#776](https://github.com/kartevonmorgen/kartevonmorgen/issues/776)(https://github.com/kartevonmorgen/kartevonmorgen/issues/776)
+- as a dropdown in the search bar [#364](https://github.com/kartevonmorgen/kartevonmorgen/issues/364) and [#776](https://github.com/kartevonmorgen/kartevonmorgen/issues/776)
 - as a checkbox-list below the search-field (in the filter area) [#68](https://github.com/kartevonmorgen/kartevonmorgen.ts/issues/68)
 - as a dropdown in the tags field while editing
 - as a checkbox-list above the tagfield while editing [#760](https://github.com/kartevonmorgen/kartevonmorgen/issues/760)
