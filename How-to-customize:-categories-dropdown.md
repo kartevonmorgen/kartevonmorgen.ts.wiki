@@ -21,4 +21,4 @@ Please check [How to customize: structure directories](https://github.com/kartev
 ![Categories Dropdown](https://user-images.githubusercontent.com/7106251/144573959-e4c15655-3b93-4131-ac78-bc2315205c44.png)
 
 ## Technical Discussion
-Issues: [#364](https://github.com/kartevonmorgen/kartevonmorgen/issues/364) and [776](https://github.com/kartevonmorgen/kartevonmorgen/issues/776)
+Issues: [#364](https://github.com/kartevonmorgen/kartevonmorgen/issues/364) and [#776](https://github.com/kartevonmorgen/kartevonmorgen/issues/776)
