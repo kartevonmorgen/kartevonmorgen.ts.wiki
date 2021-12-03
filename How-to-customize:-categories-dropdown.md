@@ -4,6 +4,9 @@ When the search input is empty, the dropdown displays a set of important tags an
 ## File Directory
 Please check [How to customize: structure directories](https://github.com/kartevonmorgen/kartevonmorgen.ts/wiki/How-to-customize:-structure-directories#dropdowns)
 
+## Sample File
+[A sample file for the categories CSV](https://github.com/kartevonmorgen/kartevonmorgen.ts/blob/develop/public/projects/main/dropdowns/categories.csv)
+
 ## CSV Preview
 | label                                   | value                                              | headline | bold | underline | italic | fontSize | icon |
 |-----------------------------------------|----------------------------------------------------|----------|------|-----------|--------|----------|------|
