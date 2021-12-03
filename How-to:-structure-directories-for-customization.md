@@ -18,4 +18,6 @@ To manage Karte von Morgen well-structured we keep all of data related to a proj
 
 ## Icons
 - Burger menu: `public/projects/${project}/icons/burger-menu-icon.webp`
+
+## Pins
 - Pins: `public/projects/${project}/pins`
