@@ -1,0 +1,21 @@
+When the search input is empty, the dropdown displays a set of important tags and categories based on its CSV file
+
+
+## File Directory
+Please check [How to customize: structure directories](https://github.com/kartevonmorgen/kartevonmorgen.ts/wiki/How-to-customize:-structure-directories#dropdowns)
+
+## CSV Preview
+| label                                   | value                                              | headline | bold | underline | italic | fontSize | icon |
+|-----------------------------------------|----------------------------------------------------|----------|------|-----------|--------|----------|------|
+| Aktion der Woche                        |                                                    | true     |      |           |        |          |      |
+| regionale Einkaufsführer                | einkaufsführer                                     |          |      |           |        |          |      |
+| Kleidung & secondhand (fairfashion)     | fair fairfashion Kleidung secondhand futurefashion |          |      |           |        |          |      |
+| Beispiele zur erweiterten Suche         |                                                    | true     |      |           |        |          |      |
+| #Fridays – filtern nur nach Stichworten | #Fridays                                           |          |      |           |        |          |      |
+
+
+## Image Preview
+![Categories Dropdown](https://user-images.githubusercontent.com/7106251/144573959-e4c15655-3b93-4131-ac78-bc2315205c44.png)
+
+## Technical Discussion
+Issues: [#364](https://github.com/kartevonmorgen/kartevonmorgen/issues/364) and [776](https://github.com/kartevonmorgen/kartevonmorgen/issues/776)
