@@ -21,8 +21,11 @@ In case you give your clients access to certain nextcloud-folders, which than ar
 
 1. Select the folder you are sharing on your local syncthing and click on 'edit' to navigate to the 'Ignore Patterns' section.
 2. There you can add the following pattern:
+
 >  !/*/filters/categories.csv
+
 >  !/*/filters/regions.csv
+
 >  *
 
 The first lines is an inversion, saying, you should syncronize it. The third line is a wildcard saying "do not syncronize anything in this folder"
