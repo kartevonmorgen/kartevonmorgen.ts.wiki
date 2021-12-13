@@ -21,3 +21,6 @@ To manage Karte von Morgen well-structured we keep all of data related to a proj
 
 ## Pins
 - Pins: `public/projects/${project}/pins`
+
+
+The 'public* folder is just needed for development purposes. The Enduser accesses the csv file without the 'public' folder in the domain. i.e. https://dev.kartevonmorgen.org/projects/main/dropdowns/categories.csv
