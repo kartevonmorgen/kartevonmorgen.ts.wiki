@@ -4,9 +4,8 @@ To manage Karte von Morgen well-structured we keep all of data related to a proj
 - Styles: `/styles/${project}`
 
 ## Dropdowns
-[categories dropdown](https://github.com/kartevonmorgen/kartevonmorgen.ts/wiki/How-to-customize:-categories-dropdown)
-- Categories: `public/projects/${project}/dropdowns/categories.csv`
-- Regions: `public/projects/${project}/dropdowns/regions.csv`
+- [Categories dropdown](https://github.com/kartevonmorgen/kartevonmorgen.ts/wiki/How-to-customize:-categories-dropdown): `public/projects/${project}/dropdowns/categories.csv`
+- [Regions dropdown](https://github.com/kartevonmorgen/kartevonmorgen.ts/wiki/How-to-customize%3A-regions-dropdown): `public/projects/${project}/dropdowns/regions.csv`
 
 ## Checkboxes
 - Main checkboxes: `public/projects/${project}/checkboxes/main-checkboxes.csv`
