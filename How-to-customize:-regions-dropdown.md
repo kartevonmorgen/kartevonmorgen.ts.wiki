@@ -2,6 +2,7 @@ The key regions can be defined as CSV file. The search filters shows these regio
 
 ## File Directory
 Please check [How to customize: structure directories](https://github.com/kartevonmorgen/kartevonmorgen.ts/wiki/How-to-customize:-structure-directories#dropdowns)
+- `public/projects/${project}/dropdowns/regions.csv`
 
 ## Sample File
 [A sample file for the regions CSV](https://github.com/kartevonmorgen/kartevonmorgen.ts/blob/develop/public/projects/main/dropdowns/regions.csv)
