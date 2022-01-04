@@ -8,7 +8,7 @@ To manage Karte von Morgen well-structured we keep all of data related to a proj
 - [Regions dropdown](https://github.com/kartevonmorgen/kartevonmorgen.ts/wiki/How-to-customize%3A-regions-dropdown): `public/projects/${project}/dropdowns/regions.csv`
 
 ## Checkboxes
-- Main checkboxes: `public/projects/${project}/checkboxes/main-checkboxes.csv`
+- [Main Tags checkboxes](https://github.com/kartevonmorgen/kartevonmorgen.ts/wiki/How-to-customize:-main-tags-checkboxes): `public/projects/${project}/checkboxes/main-checkboxes.csv`
 
 ## Burger Menu
 - Burger menu: `public/projects/${project}/burger-menu.json`
