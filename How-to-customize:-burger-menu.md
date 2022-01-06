@@ -3,7 +3,7 @@ The burger menu appears on the top right corner of the map and is responsible fo
 ## File directory
 Please check [How to customize: structure directories](https://github.com/kartevonmorgen/kartevonmorgen.ts/wiki/How-to-customize:-structure-directories#burger-menu)
 
-## Sample file
+## Sample files
 - [A sample file](https://github.com/kartevonmorgen/kartevonmorgen.ts/blob/develop/public/projects/main/burger-menu.json) for the burger menu config
 - [A sample file](https://github.com/kartevonmorgen/kartevonmorgen.ts/blob/develop/public/projects/main/icons/burger-menu-icon.webp) for the burger menu icon
 
