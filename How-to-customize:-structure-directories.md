@@ -12,6 +12,7 @@ To manage Karte von Morgen well-structured we keep all of data related to a proj
 
 ## Burger Menu
 - Burger menu: `public/projects/${project}/burger-menu.json`
+- Burger menu icon: `/public/projects/${project}/icons/burger-menu-icon.webp`
 
 ## Map Config
 - Config: `public/projects/${project}/config.json`
