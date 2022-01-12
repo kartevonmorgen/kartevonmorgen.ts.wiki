@@ -1,5 +1,5 @@
-1. create a user `$adduser <user>`
-1. add user to sudo group `$adduser <user> sudo`
+1. create a user `adduser <user>`
+1. add user to sudo group `adduser <user> sudo`
 1. login to the user `sudo su - <user>`
 1. install [nvm](https://github.com/nvm-sh/nvm)
 1. close and reopen your terminal to start using nvm
