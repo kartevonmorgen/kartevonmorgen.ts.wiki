@@ -1,4 +1,5 @@
-When the search input is empty, the dropdown displays a set of important tags and categories based on its CSV file
+When the search input is empty, the dropdown displays a set of important tags and categories based on its CSV file. This predefined list of categories (prominent tags) is customizable. Each iframe / URL can redirect to a different set by just changing the URL from  `/m/main?` to  `/m/${project}?` 
+Example: https://new.kartevonmorgen.org/m/main?c=50,10&z=7.00 to https://new.kartevonmorgen.org/m/edu?c=50,10&z=7.00
 
 
 ## File Directory
