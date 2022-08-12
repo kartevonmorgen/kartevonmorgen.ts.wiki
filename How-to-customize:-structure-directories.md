@@ -1,3 +1,7 @@
+All Information added to https://github.com/kartevonmorgen/kartevonmorgen.ts/wiki/Customization
+
+# This is an archive Version
+
 To manage Karte von Morgen well-structured we keep all of data related to a project will be under directories with the name of the project
 
 ## Styles
