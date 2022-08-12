@@ -2,6 +2,7 @@ Clients are motivated to have their own customization. Having that on mind, Kart
 
 # Flexible Modules & Styles
 To manage Karte von Morgen well-structured we keep all of data related to a project will be under directories with the name of the project
+The 'public* folder is just needed for development purposes. The Enduser accesses the csv file without the 'public' folder in the domain. i.e. https://dev.kartevonmorgen.org/projects/main/dropdowns/categories.csv
 
 # Predefined Tags
 predefined set of tags, which is shown like categories:
@@ -75,4 +76,3 @@ The type of icon is font-awesome `IconProp` but for the sake of simplicity let's
 
 
 
-The 'public* folder is just needed for development purposes. The Enduser accesses the csv file without the 'public' folder in the domain. i.e. https://dev.kartevonmorgen.org/projects/main/dropdowns/categories.csv
