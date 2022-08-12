@@ -11,12 +11,52 @@ predefined set of tags, which is shown like categories:
 - as a checkbox-list below the search-field (in the filter area) [#68](https://github.com/kartevonmorgen/kartevonmorgen.ts/issues/68)
   - as a checkbox-list above the tagfield while editing [#760](https://github.com/kartevonmorgen/kartevonmorgen/issues/760)
 
-## Dropdowns
+# Dropdowns
+When the search input is empty, the dropdown displays a set of important tags and categories based on its CSV file. This predefined list of categories (prominent tags) is customizable. Each iframe / URL can redirect to a different set by just changing the URL from  `/m/main?` to  `/m/${project}?` 
+Example: https://new.kartevonmorgen.org/m/main?c=50,10&z=7.00 to https://new.kartevonmorgen.org/m/edu?c=50,10&z=7.00
+
+Also key regions can be defined as CSV file, which will be promoted by clicking in the location searchfield below the content search. The search filters shows these regions as a Select dropdown that when a client click on the desired option, the map flies to the specified region.
+
 ### File directory
 - [Categories dropdown](https://github.com/kartevonmorgen/kartevonmorgen.ts/wiki/How-to-customize:-categories-dropdown): `public/projects/${project}/dropdowns/categories.csv`
 - [Regions dropdown](https://github.com/kartevonmorgen/kartevonmorgen.ts/wiki/How-to-customize%3A-regions-dropdown): `public/projects/${project}/dropdowns/regions.csv`
 
-## Checkboxes
+### Sample File for category CSV
+[A sample file for the categories CSV](https://github.com/kartevonmorgen/kartevonmorgen.ts/blob/develop/public/projects/main/dropdowns/categories.csv)
+
+#### CSV Preview
+| label                                   | value                                              | headline | bold | underline | italic | fontSize | icon |
+|-----------------------------------------|----------------------------------------------------|----------|------|-----------|--------|----------|------|
+| Aktion der Woche                        |                                                    | true     |      |           |        |          |      |
+| regionale Einkaufsführer                | einkaufsführer                                     |          |      |           |        |          |      |
+| Kleidung & secondhand (fairfashion)     | fair fairfashion Kleidung secondhand futurefashion |          |      |           |        |          |      |
+| Beispiele zur erweiterten Suche         |                                                    | true     |      |           |        |          |      |
+| #Fridays – filtern nur nach Stichworten | #Fridays                                           |          |      |           |        |          |      |
+
+
+#### Image Preview
+![Categories Dropdown](https://user-images.githubusercontent.com/7106251/144573959-e4c15655-3b93-4131-ac78-bc2315205c44.png)
+
+### Sample File for regions csv
+[A sample file for the regions CSV](https://github.com/kartevonmorgen/kartevonmorgen.ts/blob/develop/public/projects/main/dropdowns/regions.csv)
+
+#### CSV Preview
+| label                                        | value     | headline | bold | underline | italic | fontSize |
+|----------------------------------------------|-----------|----------|------|-----------|--------|----------|
+| … Bitte Ortsnamen eingeben und Enter drücken |           |          |      |           |        |          |
+| Baden-Württemberg:                           |           | true     |      |           |        |          |
+| Stuttgart                                    | Stuttgart |          |      |           |        |          |
+| Karlsruhe                                    | Karlsruhe |          |      |           |        |          |
+| Freiburg                                     | Freiburg  |          |      |           |        |          |
+
+
+#### Image Preview
+![Regions Dropdown](https://user-images.githubusercontent.com/7106251/144585506-f33a6e84-ce50-4bff-bbcc-964a24084018.png)
+
+### Technical Discussion on dropdowns
+Issues: [#364](https://github.com/kartevonmorgen/kartevonmorgen/issues/364) and [#776](https://github.com/kartevonmorgen/kartevonmorgen/issues/776)
+
+# Checkboxes
 ### File directory
 - [Main Tags checkboxes](https://github.com/kartevonmorgen/kartevonmorgen.ts/wiki/How-to-customize:-main-tags-checkboxes): `public/projects/${project}/checkboxes/main-checkboxes.csv`
 
