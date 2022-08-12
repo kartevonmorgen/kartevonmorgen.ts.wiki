@@ -1,3 +1,7 @@
+New article unter  https://github.com/kartevonmorgen/kartevonmorgen.ts/wiki/Customization#dropdowns
+
+# This in archived
+
 The key regions can be defined as CSV file. The search filters shows these regions as a Select dropdown that when a client click on the desired option, the map flies to the specified region
 
 ## File Directory
