@@ -4,10 +4,10 @@ The key regions can be defined as CSV file. The search filters shows these regio
 Please check [How to customize: structure directories](https://github.com/kartevonmorgen/kartevonmorgen.ts/wiki/How-to-customize:-structure-directories#dropdowns)
 - `public/projects/${project}/dropdowns/regions.csv`
 
-## Sample File
+### Sample File for regions csv
 [A sample file for the regions CSV](https://github.com/kartevonmorgen/kartevonmorgen.ts/blob/develop/public/projects/main/dropdowns/regions.csv)
 
-## CSV Preview
+#### CSV Preview
 | label                                        | value     | headline | bold | underline | italic | fontSize |
 |----------------------------------------------|-----------|----------|------|-----------|--------|----------|
 | … Bitte Ortsnamen eingeben und Enter drücken |           |          |      |           |        |          |
@@ -17,7 +17,7 @@ Please check [How to customize: structure directories](https://github.com/kartev
 | Freiburg                                     | Freiburg  |          |      |           |        |          |
 
 
-## Image Preview
+#### Image Preview
 ![Regions Dropdown](https://user-images.githubusercontent.com/7106251/144585506-f33a6e84-ce50-4bff-bbcc-964a24084018.png)
 
 ## Technical Discussion
