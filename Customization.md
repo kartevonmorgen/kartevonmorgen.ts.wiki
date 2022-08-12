@@ -1,6 +1,5 @@
 Clients are motivated to have their own customization. Having that on mind, Karte von Morgen is designed to be highly flexible. Hence, we respect the [Open-Closed Principle](https://en.wikipedia.org/wiki/Open%E2%80%93closed_principle#:~:text=In%20object%2Doriented%20programming%2C%20the,without%20modifying%20its%20source%20code.) in every aspect of project. By that we mean adding a customization should be possible by adding a file or few files, but not changing the code base. Which led us to separate configuration and styling files from the project.
 
-# Flexible Modules & Styles
 To manage Karte von Morgen well-structured we keep all of data related to a project will be under directories with the name of the project
 The 'public* folder is just needed for development purposes. The Enduser accesses the csv file without the 'public' folder in the domain. i.e. https://dev.kartevonmorgen.org/projects/main/dropdowns/categories.csv
 
@@ -11,7 +10,7 @@ predefined set of tags, which is shown like categories:
 - as a checkbox-list below the search-field (in the filter area) [#68](https://github.com/kartevonmorgen/kartevonmorgen.ts/issues/68)
   - as a checkbox-list above the tagfield while editing [#760](https://github.com/kartevonmorgen/kartevonmorgen/issues/760)
 
-# Dropdowns
+## Dropdowns
 When the search input is empty, the dropdown displays a set of important tags and categories based on its CSV file. This predefined list of categories (prominent tags) is customizable. Each iframe / URL can redirect to a different set by just changing the URL from  `/m/main?` to  `/m/${project}?` 
 Example: https://new.kartevonmorgen.org/m/main?c=50,10&z=7.00 to https://new.kartevonmorgen.org/m/edu?c=50,10&z=7.00
 
@@ -56,7 +55,7 @@ Also key regions can be defined as CSV file, which will be promoted by clicking 
 ### Technical Discussion on dropdowns
 Issues: [#364](https://github.com/kartevonmorgen/kartevonmorgen/issues/364) and [#776](https://github.com/kartevonmorgen/kartevonmorgen/issues/776)
 
-# Checkboxes
+## Checkboxes
 ### File directory
 - [Main Tags checkboxes](https://github.com/kartevonmorgen/kartevonmorgen.ts/wiki/How-to-customize:-main-tags-checkboxes): `public/projects/${project}/checkboxes/main-checkboxes.csv`
 
