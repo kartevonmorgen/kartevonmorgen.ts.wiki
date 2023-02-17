@@ -17,3 +17,11 @@ Many more alternatives you can try: [here](https://alternativeto.net/software/vi
 To work best with our code, we recommend you to use the following plugins for VSCodium, which you will find under "Extensions"-Button at the left side: (See also https://codevoweb.com/top-10-best-vs-code-extensions-for-react-developers/?utm_content=cmp-true)
 1. Total TypeScript (Learn TypeScript from within your IDE. Get helpful hints on syntax, and get translations of TypeScript's most cryptic errors.)
 2. GitLens (Quickly glimpse into whom, why, and when a line or code block was changed)
+3. GitHub Pull Requests and Issues (Pull Request and Issue Provider for GitHub)
+4. Tailwind CSS IntelliSense
+5. Prettier
+6. TODO Highlight
+
+#### Connect to Github
+Via the Button "Source Control" on the left (Strg + Shift + G) you can choose "Clone Repository" which leads you to login on github, where you can choose our Repo https://github.com/kartevonmorgen/kartevonmorgen.ts (Make sure, you dont load the old frontend without .ts or the backend)
+
