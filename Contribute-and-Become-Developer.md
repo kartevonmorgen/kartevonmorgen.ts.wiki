@@ -13,3 +13,7 @@ Like if you are writing a book, you need Text-Programs like "Word" (proprietary)
 3. https://vscodium.com/ is the same Code like Visual Studio from Microsoft, but open source and without tracking
 Many more alternatives you can try: [here](https://alternativeto.net/software/visual-studio/?license=opensource) and [here](https://opensource.com/article/20/6/open-source-alternatives-vs-code)
 
+#### Install Plugins
+To work best with our code, we recommend you to use the following plugins for VSCodium, which you will find under "Extensions"-Button at the left side: (See also https://codevoweb.com/top-10-best-vs-code-extensions-for-react-developers/?utm_content=cmp-true)
+1. Total TypeScript (Learn TypeScript from within your IDE. Get helpful hints on syntax, and get translations of TypeScript's most cryptic errors.)
+2. GitLens (Quickly glimpse into whom, why, and when a line or code block was changed)
