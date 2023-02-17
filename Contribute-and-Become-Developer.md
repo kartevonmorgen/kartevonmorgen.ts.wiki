@@ -12,3 +12,4 @@ Like if you are writing a book, you need Text-Programs like "Word" (proprietary)
 2. https://code.visualstudio.com/ needs some extra [plugins](https://codevoweb.com/top-10-best-vs-code-extensions-for-react-developers/?utm_content=cmp-true) but is free, although licenced proprietary by Microsoft
 3. https://vscodium.com/ is the same Code like Visual Studio from Microsoft, but open source and without tracking
 Many more alternatives you can try: [here](https://alternativeto.net/software/visual-studio/?license=opensource) and [here](https://opensource.com/article/20/6/open-source-alternatives-vs-code)
+
