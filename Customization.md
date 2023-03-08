@@ -69,16 +69,21 @@ The general style of project is defined under [styles directory](https://github.
 ### File directory
 - Styles: `/styles/${project}`
 
+## Pins
+The balloons can be replaced with new images
+### File directory
+- Pins: `public/projects/${project}/pins`
+
+### Pin Colours
+The Colour of pins are adjustable, based on their hashtags. Find out more here
+https://github.com/kartevonmorgen/kartevonmorgen.ts/wiki/How-to-customize:-marker-colors
 
 ## Icons
 For now only the burger menu's icon is dynamic. More flexible would be available as requested
 ### File directory
 - Burger menu: `public/projects/${project}/icons/burger-menu-icon.webp`
 
-## Pins
-The balloons can be replaced with new images
-### File directory
-- Pins: `public/projects/${project}/pins`
+
 
 ## Burger Menu
 The burger menu appears on the top right corner of the map and is responsible for showing primary links. This menu is configurable through its config file. The top right is dynamic in terms of link, title, icon, and policy. policy is the strategy whether to open the link in the current tab or open a new one
