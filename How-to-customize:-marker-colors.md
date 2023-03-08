@@ -16,6 +16,9 @@ It has two columns of `tag` and `color`. the `tag` is a single string representi
 | refill         | goldenrod   |
 | cd             | greenyellow |
 
+### Error-Handling
+Most errors occur, if you have a spacing in the color-coloum.
+
 ## Details
 When a map marker wants to get rendered it calls NextJS backend api with the tags from the entry to check whether there's any color associated with them or not. if there any tag of the entry exist in the `csv` file the first matching color will return to be used in the markers.
 
