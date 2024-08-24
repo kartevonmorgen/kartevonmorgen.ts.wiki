@@ -1,3 +1,7 @@
+This is archived version.
+Current version here: https://github.com/kartevonmorgen/kartevonmorgen.ts/wiki/Customization#checkboxes
+
+
 It's possible to facilitate the search options by providing a set of tags as checkboxes. These checkboxes render at the search filter area and the add/edit entity forms. The data for the checkboxes from a configurable CSV file.
 
 ## File Directory
