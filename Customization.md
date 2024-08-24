@@ -112,10 +112,20 @@ General configuration of map including the default center and zoom when map open
 **File directory**
 - Config: `public/projects/${project}/config.json`
 
-### Map Color
+## Map Color
+Sometimes its better if the map-background is just grey to have less disturbance for website-visitors and to make especially green points more prominent.
+
 In the `config.json` you can define, if the default view of the map is grey or colorful
+![grafik](https://github.com/user-attachments/assets/8bde186e-5d0c-4389-bf85-6f064bb9301b)
+
 - color: "colorStyle": "standard"
 - grey: "colorStyle": "gray"
+
+Every User can change the background color with the slider on the right side, and for each Iframe you can just define the background color by the following URL-Attribute:
+- &mapColorMode=gray
+- &mapColorMode=standard
+
+
 
 ## Styles
 The general style of project is defined under [styles directory](https://github.com/kartevonmorgen/kartevonmorgen.ts/tree/develop/styles)
