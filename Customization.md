@@ -16,14 +16,14 @@ Example: https://new.kartevonmorgen.org/m/main?c=50,10&z=7.00 to https://new.kar
 
 Also key regions can be defined as CSV file, which will be promoted by clicking in the location searchfield below the content search. The search filters shows these regions as a Select dropdown that when a client click on the desired option, the map flies to the specified region.
 
-### File directory
+**File directory**
 - [Categories dropdown](https://github.com/kartevonmorgen/kartevonmorgen.ts/wiki/How-to-customize:-categories-dropdown): `public/projects/${project}/dropdowns/categories.csv`
 - [Regions dropdown](https://github.com/kartevonmorgen/kartevonmorgen.ts/wiki/How-to-customize%3A-regions-dropdown): `public/projects/${project}/dropdowns/regions.csv`
 
 ### Sample File for category CSV
 [A sample file for the categories CSV](https://github.com/kartevonmorgen/kartevonmorgen.ts/blob/develop/public/projects/main/dropdowns/categories.csv)
 
-#### CSV Preview
+**CSV Preview**
 | label                                   | value                                              | headline | bold | underline | italic | fontSize | icon |
 |-----------------------------------------|----------------------------------------------------|----------|------|-----------|--------|----------|------|
 | Aktion der Woche                        |                                                    | true     |      |           |        |          |      |
@@ -33,13 +33,13 @@ Also key regions can be defined as CSV file, which will be promoted by clicking 
 | #Fridays – filtern nur nach Stichworten | #Fridays                                           |          |      |           |        |          |      |
 
 
-#### Image Preview
+**Image Preview**
 ![Categories Dropdown](https://user-images.githubusercontent.com/7106251/144573959-e4c15655-3b93-4131-ac78-bc2315205c44.png)
 
 ### Sample File for regions csv
 [A sample file for the regions CSV](https://github.com/kartevonmorgen/kartevonmorgen.ts/blob/develop/public/projects/main/dropdowns/regions.csv)
 
-#### CSV Preview
+**CSV Preview**
 | label                                        | value     | headline | bold | underline | italic | fontSize |
 |----------------------------------------------|-----------|----------|------|-----------|--------|----------|
 | … Bitte Ortsnamen eingeben und Enter drücken |           |          |      |           |        |          |
@@ -49,29 +49,57 @@ Also key regions can be defined as CSV file, which will be promoted by clicking 
 | Freiburg                                     | Freiburg  |          |      |           |        |          |
 
 
-#### Image Preview
+**Image Preview**
 ![Regions Dropdown](https://user-images.githubusercontent.com/7106251/144585506-f33a6e84-ce50-4bff-bbcc-964a24084018.png)
 
-### Technical Discussion on dropdowns
+**Technical Discussion on dropdowns**
 Issues: [#364](https://github.com/kartevonmorgen/kartevonmorgen/issues/364) and [#776](https://github.com/kartevonmorgen/kartevonmorgen/issues/776)
 
 ## Checkboxes
-### File directory
+
+This feature should help fast filtering and mapping. You can define a few checkboxes (we recommend less than 10) that help the user to filter for prominent topics and especially to map easily with the correct tags. Behind one checkbox can be many tags.
+
+**File directory**
 - [Main Tags checkboxes](https://github.com/kartevonmorgen/kartevonmorgen.ts/wiki/How-to-customize:-main-tags-checkboxes): `public/projects/${project}/checkboxes/main-checkboxes.csv`
 
 # Map Config
 General configuration of map including the default center and zoom when map opens
-### File directory
+```
+{
+  "map": {
+    "location": {
+      "lat": 50.826,
+      "lng": 5.6030,
+      "zoom": 6
+    },
+	"colorStyle": "standard"
+  },
+  "popularTags": {
+    "min_count": 2
+  },
+  "sidebar": {
+    "title": 
+   }
+}
+
+```
+
+**File directory**
 - Config: `public/projects/${project}/config.json`
+
+### Map Color
+In the `config.json` you can define, if the default view of the map is grey or colorful
+- color: "colorStyle": "standard"
+- grey: "colorStyle": "gray"
 
 ## Styles
 The general style of project is defined under [styles directory](https://github.com/kartevonmorgen/kartevonmorgen.ts/tree/develop/styles)
-### File directory
+**File directory**
 - Styles: `/styles/${project}`
 
 ## Pins
 The balloons can be replaced with new images
-### File directory
+**File directory**
 - Pins: `public/projects/${project}/pins`
 
 ### Pin Colours
@@ -80,7 +108,7 @@ https://github.com/kartevonmorgen/kartevonmorgen.ts/wiki/How-to-customize:-marke
 
 ## Icons
 For now only the burger menu's icon is dynamic. More flexible would be available as requested
-### File directory
+**File directory**
 - Burger menu: `public/projects/${project}/icons/burger-menu-icon.webp`
 
 
@@ -88,19 +116,19 @@ For now only the burger menu's icon is dynamic. More flexible would be available
 ## Burger Menu
 The burger menu appears on the top right corner of the map and is responsible for showing primary links. This menu is configurable through its config file. The top right is dynamic in terms of link, title, icon, and policy. policy is the strategy whether to open the link in the current tab or open a new one
 
-### File directory
+**File directory**
 - Burger menu: `public/projects/${project}/burger-menu.json`
 - Burger menu icon: `/public/projects/${project}/icons/burger-menu-icon.webp`
 
-#### Sample files
+**Sample files**
 - [A sample file](https://github.com/kartevonmorgen/kartevonmorgen.ts/blob/develop/public/projects/main/burger-menu.json) for the burger menu config
 - [A sample file](https://github.com/kartevonmorgen/kartevonmorgen.ts/blob/develop/public/projects/main/icons/burger-menu-icon.webp) for the burger menu icon
 
-#### JSON Scheme (Technical)
+**JSON Scheme (Technical)**
 [Here on the repository](https://github.com/kartevonmorgen/kartevonmorgen.ts/blob/f13cb2e7d472d7044c7ae00e1cb146bf13252db7/pages/api/v0/maps/%5Bproject%5D/config/burger-menu.ts#L36) you can find the actual type of burger menu config <br>
 Here is the link to LinksWithIcon data transfer object: [link](https://github.com/kartevonmorgen/kartevonmorgen.ts/blob/develop/dtos/LinkWithIcon.ts)
 
-#### JSON Scheme (Non-Technical)
+**JSON Scheme (Non-Technical)**
 
 ```typescript
 [
@@ -115,7 +143,7 @@ Here is the link to LinksWithIcon data transfer object: [link](https://github.co
 
 The type of icon is font-awesome `IconProp` but for the sake of simplicity let's consider that a font-awesome icon name 
 
-#### Image Preview
+**Image Preview**
 ![Burger Menue](https://user-images.githubusercontent.com/7106251/148426859-78dfccf3-de2d-41d2-9732-980488873c04.png)
 
 
