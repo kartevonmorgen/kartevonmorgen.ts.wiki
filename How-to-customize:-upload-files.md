@@ -1,9 +1,10 @@
-If you just have a static file, you can place the csv to the server just by ftp-upload.
+If you just have a static file, you can place the csv to the server just by ftp-upload to the public-folder of your directory.
+Example: https://www.kartevonmorgen.org/public/projects/kvm/config.json
 
-## Install Syncthing
-But if you have many csv-files from all your users, which they should be able to update frequently, then the best way of placing the csv file under your domain is by [installing Syncthing on your server](https://syncthing.net/). This tool can syncronize any local folder to your server. And if you select a local Nextcloud-folder, you can share the access to the folder, or their subfolders, to your clients, so they can edit their csv files autonomously any time, and it gets updated, as long as your local computer with the syncthing installed is running.
+But if you have many csv-files from all your users, which they should be able to update frequently, then the best way of placing the csv file under your domain is by [installing Syncthing on your server](https://syncthing.net/) or nextcloud on your server. This tool can syncronize any local folder to your server. And if you select a local Nextcloud-folder, you can share the access to the folder, or their subfolders, to your clients, so they can edit their csv files autonomously any time, and it gets updated, as long as your local computer with the syncthing installed is running.
 
 - Issue: https://github.com/kartevonmorgen/kartevonmorgen/issues/804
+Since 2023 the Karte von morgen Team is using nextcloud to sync the public folder directly to the server. Before we have used Syncthing.
 
 ## Configure Syncthing
 Your syncthing on the server should be configured, to accept all folder-invitations automatically.
