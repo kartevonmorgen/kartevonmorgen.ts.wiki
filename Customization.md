@@ -11,19 +11,22 @@ predefined set of tags, which is shown like categories:
   - as a checkbox-list above the tagfield while editing [#760](https://github.com/kartevonmorgen/kartevonmorgen/issues/760)
 
 ## Dropdowns
-When the search input is empty, the dropdown displays a set of important tags and categories based on its CSV file. This predefined list of categories (prominent tags) is customizable. Each iframe / URL can redirect to a different set by just changing the URL from  `/m/main?` to  `/m/${project}?` 
+This predefined list of categories (prominent tags) is customizable. Each iframe / URL can redirect to a different set by just changing the URL from  `/m/main?` to  `/m/${project}?` 
 Example: https://new.kartevonmorgen.org/m/main?c=50,10&z=7.00 to https://new.kartevonmorgen.org/m/edu?c=50,10&z=7.00
 
-Also key regions can be defined as CSV file, which will be promoted by clicking in the location searchfield below the content search. The search filters shows these regions as a Select dropdown that when a client click on the desired option, the map flies to the specified region.
+
 
 **File directory**
 - [Categories dropdown](https://github.com/kartevonmorgen/kartevonmorgen.ts/wiki/How-to-customize:-categories-dropdown): `public/projects/${project}/dropdowns/categories.csv`
 - [Regions dropdown](https://github.com/kartevonmorgen/kartevonmorgen.ts/wiki/How-to-customize%3A-regions-dropdown): `public/projects/${project}/dropdowns/regions.csv`
 
-### Sample File for category CSV
+### categories
+When the search input is empty, the dropdown displays a adaptable set of important tags and categories based on its CSV file. 
+
+**Sample File for category CSV**
 [A sample file for the categories CSV](https://github.com/kartevonmorgen/kartevonmorgen.ts/blob/develop/public/projects/main/dropdowns/categories.csv)
 
-**CSV Preview**
+**CSV Preview for category csv**
 | label                                   | value                                              | headline | bold | underline | italic | fontSize | icon |
 |-----------------------------------------|----------------------------------------------------|----------|------|-----------|--------|----------|------|
 | Aktion der Woche                        |                                                    | true     |      |           |        |          |      |
@@ -34,9 +37,13 @@ Also key regions can be defined as CSV file, which will be promoted by clicking 
 
 
 **Image Preview**
+
 ![Categories Dropdown](https://user-images.githubusercontent.com/7106251/144573959-e4c15655-3b93-4131-ac78-bc2315205c44.png)
 
-### Sample File for regions csv
+### regions 
+Also key regions can be defined as CSV file, which will be promoted by clicking in the location searchfield below the content search. The search filters shows these regions as a Select dropdown that when a client click on the desired option, the map flies to the specified region.
+
+**Sample File for regions csv**
 [A sample file for the regions CSV](https://github.com/kartevonmorgen/kartevonmorgen.ts/blob/develop/public/projects/main/dropdowns/regions.csv)
 
 **CSV Preview**
@@ -55,12 +62,30 @@ Also key regions can be defined as CSV file, which will be promoted by clicking 
 **Technical Discussion on dropdowns**
 Issues: [#364](https://github.com/kartevonmorgen/kartevonmorgen/issues/364) and [#776](https://github.com/kartevonmorgen/kartevonmorgen/issues/776)
 
-## Checkboxes
+### Checkboxes
 
 This feature should help fast filtering and mapping. You can define a few checkboxes (we recommend less than 10) that help the user to filter for prominent topics and especially to map easily with the correct tags. Behind one checkbox can be many tags.
+It's possible to facilitate the search options by providing a set of tags as checkboxes. These checkboxes render at the search filter area and the add/edit entity forms. The data for the checkboxes from a configurable CSV file.
 
 **File directory**
 - [Main Tags checkboxes](https://github.com/kartevonmorgen/kartevonmorgen.ts/wiki/How-to-customize:-main-tags-checkboxes): `public/projects/${project}/checkboxes/main-checkboxes.csv`
+
+**Sample File**
+[A sample file for the checkboxes CSV](https://github.com/kartevonmorgen/kartevonmorgen.ts/blob/develop/public/projects/main/checkboxes/main-checkboxes.csv)
+
+**CSV Preview**
+| label                    | value                            |
+|--------------------------|----------------------------------|
+| regionale Einkaufsführer | einkaufsführer                   |
+| Lebensmittel             | bio,Lebensmittel,vegan,weltladen |
+
+**Image Preview**
+![Checkboxes in the search filters](https://user-images.githubusercontent.com/7106251/144588320-f6ac7faf-9a1d-4a8b-83a2-626597ff11e7.png)
+
+![Checkboxes in the forms](https://user-images.githubusercontent.com/7106251/144588337-1714d6d4-ecfa-4fd0-9bdf-3f43c5f3f090.png)
+
+**Technical Discussion**
+Issue [#760](https://github.com/kartevonmorgen/kartevonmorgen/issues/760)
 
 # Map Config
 General configuration of map including the default center and zoom when map opens
