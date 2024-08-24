@@ -122,10 +122,12 @@ In the `config.json` you can define, if the default view of the map is grey or c
 - grey: "colorStyle": "gray"
 
 Every User can change the background color with the slider on the right side, and for each Iframe you can just define the background color by the following URL-Attribute:
-- &mapColorMode=gray
-- &mapColorMode=standard
+- &mapColorMode=gray      Example: https://www.kartevonmorgen.org/m/main?c=50.8198%2C5.6030&z=6.00&mapColorMode=gray
+- &mapColorMode=standard  Example: https://www.kartevonmorgen.org/m/main?c=50.8129%2C5.6030&z=6.00&mapColorMode=standard
 
 
+**Technical discussion**
+Issue: https://github.com/kartevonmorgen/kartevonmorgen.ts/issues/227
 
 ## Styles
 The general style of project is defined under [styles directory](https://github.com/kartevonmorgen/kartevonmorgen.ts/tree/develop/styles)
