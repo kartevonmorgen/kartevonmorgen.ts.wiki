@@ -1,3 +1,5 @@
+Moved to: https://github.com/kartevonmorgen/kartevonmorgen.ts/wiki/Customization#pin-colours
+
 ## Introduction
 As requirement the pin colors should be adjustable based on tags easily. For that reason, we introduced a `csv` configuration in which tags and their colors can be defined, and the pins or markers will get that color dynamically.
 A German End-User description of this function can be found here: https://blog.vonmorgen.org/pin-farben/
