@@ -231,9 +231,32 @@ returns:
 issue: [#5](https://github.com/kartevonmorgen/kartevonmorgen.ts/issues/5)
 
 ## Icons
-For now only the burger menu's icon is dynamic. More flexible would be available as requested
+You can add Icons to the Pins on the map and you could change the icons in the burger menu.
+
 **File directory**
-- Burger menu: `public/projects/${project}/icons/burger-menu-icon.webp`
+- Config: `public/projects/${project}/pins/dynamic_icons.csv`
+
+<html>
+<body>
+
+tag | icon
+-- | --
+refill | FaRegFutbol
+
+</body>
+</html>
+
+
+https://github.com/kartevonmorgen/kartevonmorgen.ts/blob/develop/public/projects/main/pins/dynamic_icons.csv
+Icon-Name from https://react-icons.github.io/react-icons/
+
+Not any icon can be just used, but we have to import it to our repo in https://github.com/kartevonmorgen/kartevonmorgen.ts/blob/develop/components/MapMarkerIcon.tsx and deploy a new version.
+
+
+
+
+**Technical discussion**
+Issue: https://github.com/kartevonmorgen/kartevonmorgen.ts/issues/218
 
 
 
@@ -241,8 +264,10 @@ For now only the burger menu's icon is dynamic. More flexible would be available
 The burger menu appears on the top right corner of the map and is responsible for showing primary links. This menu is configurable through its config file. The top right is dynamic in terms of link, title, icon, and policy. policy is the strategy whether to open the link in the current tab or open a new one
 
 **File directory**
+- Burger menu Icons: `public/projects/${project}/icons/burger-menu-icon.webp`
 - Burger menu: `public/projects/${project}/burger-menu.json`
 - Burger menu icon: `/public/projects/${project}/icons/burger-menu-icon.webp`
+
 
 **Sample files**
 - [A sample file](https://github.com/kartevonmorgen/kartevonmorgen.ts/blob/develop/public/projects/main/burger-menu.json) for the burger menu config
