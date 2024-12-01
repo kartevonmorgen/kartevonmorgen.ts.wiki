@@ -230,8 +230,22 @@ returns:
 **Technical discussion**
 issue: [#5](https://github.com/kartevonmorgen/kartevonmorgen.ts/issues/5)
 
-## Icons
-You can add Icons to the Pins on the map and you could change the icons in the burger menu.
+## Icons on Pins
+You can add individual Icons to the Pins on the map. That gives your map an individual look and if you use clear Icons on the Pins, the user can find faster, what he/she is looking for.
+
+It is a two step Process, to add the icons
+1. Make the icons available in the code
+2. Define which tag of an entry triggers which icon on the pin
+
+#### Make Icons available
+
+Not any icon can be just used, but we have to import it to our repo first in https://github.com/kartevonmorgen/kartevonmorgen.ts/blob/develop/components/MapMarkerIcon.tsx and deploy a new version.
+
+You can choose any Icon from https://react-icons.github.io/react-icons/
+You need to send us the link or name of your icon, so we can make it available in our code of the map
+
+#### Make Icons visible on the map
+you can choose hashtags and assign an icon to them via a csv file in the public folder, accessible via nextcloud.
 
 **File directory**
 - Config: `public/projects/${project}/pins/dynamic_icons.csv`
@@ -248,17 +262,9 @@ refill | FaRegFutbol
 
 
 https://github.com/kartevonmorgen/kartevonmorgen.ts/blob/develop/public/projects/main/pins/dynamic_icons.csv
-Icon-Name from https://react-icons.github.io/react-icons/
-
-Not any icon can be just used, but we have to import it to our repo in https://github.com/kartevonmorgen/kartevonmorgen.ts/blob/develop/components/MapMarkerIcon.tsx and deploy a new version.
-
-
-
 
 **Technical discussion**
 Issue: https://github.com/kartevonmorgen/kartevonmorgen.ts/issues/218
-
-
 
 ## Burger Menu
 The burger menu appears on the top right corner of the map and is responsible for showing primary links. This menu is configurable through its config file. The top right is dynamic in terms of link, title, icon, and policy. policy is the strategy whether to open the link in the current tab or open a new one
