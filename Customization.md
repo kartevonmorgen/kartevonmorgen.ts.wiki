@@ -158,7 +158,41 @@ The balloons can be replaced with new images
 **File directory**
 - Pins: `public/projects/${project}/pins`
 
-### Pin Colours
+### Pin-Type Colours and Left border color of the cards in the sidebar
+- it is now fully configurable through the config.json inside the project folders
+- the theme colors are optional and if not present it falls back to the default colors we already have
+- **It is a breaking change since the variables in the main.js are modified**. So if for any customer we manually mount the main.js on the deployment stage they needs to get updated
+- Since the color of the buttons of the type chooser and the borders are shared for keeping the consistency, changing this color will also change the color of the type choosers
+
+Sample of the new config.json file. A new field of theme is added
+```json
+{
+  "map": {
+    "location": {
+      "lat": 50.8129,
+      "lng": 5.6030,
+      "zoom": 6
+    },
+    "colorStyle": "gray"
+  },
+  "popularTags": {
+    "min_count": 2
+  },
+  "sidebar": {
+    "title": ""
+  },
+  "theme": {
+    "categoryColors": {
+      "initiative": "#a4c93e",
+      "company": "#31a1b6",
+      "event": "#eb80a9"
+    }
+  }
+}
+```
+
+
+### Pin Colours by Hashtags
 The Colour of pins are adjustable, based on their hashtags. 
 As requirement the pin colors should be adjustable based on tags easily. For that reason, we introduced a `csv` configuration in which tags and their colors can be defined, and the pins or markers will get that color dynamically.
 A German End-User description of this function can be found here: https://blog.vonmorgen.org/pin-farben/
