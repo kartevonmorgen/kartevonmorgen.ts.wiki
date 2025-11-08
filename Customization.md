@@ -87,6 +87,25 @@ It's possible to facilitate the search options by providing a set of tags as che
 **Technical Discussion**
 Issue [#760](https://github.com/kartevonmorgen/kartevonmorgen/issues/760)
 
+## Hide Type Buttons
+
+You can control, if the 3 Type-Buttons below the searchline is visible or not via an ULR command
+-  &typechooser=hide
+- typechooser=hide https://dev.kartevonmorgen.org/en/m/main?c=50.8129%2C5.5920&z=6.00&mapColorMode=gray&typechooser=no
+
+<img width="933" height="364" alt="Image" src="https://github.com/user-attachments/assets/24814223-510c-41f7-ae4f-66da1f25b019" />
+
+- **typechooser=hide** https://dev.kartevonmorgen.org/en/m/main?c=50.8129%2C5.5920&z=6.00&mapColorMode=gray&typechooser=hide
+
+<img width="918" height="948" alt="Image" src="https://github.com/user-attachments/assets/34e6530c-54cc-4c05-9e0a-a91fb8a04195" />
+
+- **typechooser=show** https://dev.kartevonmorgen.org/en/m/main?c=50.8129%2C5.5920&z=6.00&mapColorMode=gray&typechooser=show
+Allways visible
+
+
+**Technical Discussion**
+Issue [#197](https://github.com/kartevonmorgen/kartevonmorgen.ts/issues/197) (Nov. 2025)
+
 # Map Config
 General configuration of map including the default center and zoom when map opens
 ```
