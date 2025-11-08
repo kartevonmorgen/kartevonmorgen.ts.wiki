@@ -106,6 +106,10 @@ Allways visible
 **Technical Discussion**
 Issue [#197](https://github.com/kartevonmorgen/kartevonmorgen.ts/issues/197) (Nov. 2025)
 
+# Hide Ratings
+By using the URL command "**&ratings=hide** at the end of the URL you can hide ratings and rating-buttons completly
+https://dev.kartevonmorgen.org/m/main?c=51.7924%2C7.7751&z=5.00&mapColorMode=gray&typechooser=no&ratings=hide
+
 # Map Config
 General configuration of map including the default center and zoom when map opens
 ```
