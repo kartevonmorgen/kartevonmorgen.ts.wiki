@@ -90,8 +90,8 @@ Issue [#760](https://github.com/kartevonmorgen/kartevonmorgen/issues/760)
 ## Hide Type Buttons
 
 You can control, if the 3 Type-Buttons below the searchline is visible or not via an ULR command
--  &typechooser=hide
-- typechooser=hide https://dev.kartevonmorgen.org/en/m/main?c=50.8129%2C5.5920&z=6.00&mapColorMode=gray&typechooser=no
+
+- **typechooser=no** https://dev.kartevonmorgen.org/en/m/main?c=50.8129%2C5.5920&z=6.00&mapColorMode=gray&typechooser=no
 
 <img width="933" height="364" alt="Image" src="https://github.com/user-attachments/assets/24814223-510c-41f7-ae4f-66da1f25b019" />
 
