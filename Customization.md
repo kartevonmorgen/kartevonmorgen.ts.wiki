@@ -111,6 +111,9 @@ Since 2025 you can partly hide the checkboxes by the following commands in the U
 * show: it shows on the searching and mapping
 * hide: doesn't show anywhere
 
+**Technical Discussion**
+Issue [#235](https://github.com/kartevonmorgen/kartevonmorgen.ts/issues/235)
+
 
 ## Hide Type Buttons
 
