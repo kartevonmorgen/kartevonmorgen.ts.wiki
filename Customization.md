@@ -62,30 +62,55 @@ Also key regions can be defined as CSV file, which will be promoted by clicking 
 **Technical Discussion on dropdowns**
 Issues: [#364](https://github.com/kartevonmorgen/kartevonmorgen/issues/364) and [#776](https://github.com/kartevonmorgen/kartevonmorgen/issues/776)
 
-### Checkboxes
+## Checkboxes
 
-This feature should help fast filtering and mapping. You can define a few checkboxes (we recommend less than 10) that help the user to filter for prominent topics and especially to map easily with the correct tags. Behind one checkbox can be many tags.
+This feature should help faster filtering and mapping. You can define a few checkboxes (we recommend less than 10) that help the user to filter for prominent topics and especially to map easily with the correct tags. Behind one checkbox can be many tags.
 It's possible to facilitate the search options by providing a set of tags as checkboxes. These checkboxes render at the search filter area and the add/edit entity forms. The data for the checkboxes from a configurable CSV file.
 
 **File directory**
-- [Main Tags checkboxes](https://github.com/kartevonmorgen/kartevonmorgen.ts/wiki/How-to-customize:-main-tags-checkboxes): `public/projects/${project}/checkboxes/main-checkboxes.csv`
+- Main Tags checkboxes: `public/projects/${project}/checkboxes/main-checkboxes.csv`
 
 **Sample File**
 [A sample file for the checkboxes CSV](https://github.com/kartevonmorgen/kartevonmorgen.ts/blob/develop/public/projects/main/checkboxes/main-checkboxes.csv)
 
 **CSV Preview**
-| label                    | value                            |
-|--------------------------|----------------------------------|
-| regionale Einkaufsführer | einkaufsführer                   |
-| Lebensmittel             | bio,Lebensmittel,vegan,weltladen |
+label | value | headline
+-- | -- | --
+regionale Einkaufsführer | einkaufsführer |  
+Lebensmittel | bio,Lebensmittel,vegan,weltladen |  
+Handwerk | handwerk |  
+Einzelhandel | einzelhandel |  
+Café | café,kaffee | Gastronomie
+Restaurant | restaurant,essen |  
+Bar | bar,getränke |  
+Yoga | yoga | Wellness & Gesundheit
+Massage | massage |  
+Fitness | fitness |  
+Buchhandlung | bücher | Bildung & Kultur
+Museum | museum |  
+Theater | theater |  
+Werkstatt | werkstatt |  
+Second Hand | secondhand |  
 
-**Image Preview**
+**Examples, where Checkboxes get shown**
+While Search
 ![Checkboxes in the search filters](https://user-images.githubusercontent.com/7106251/144588320-f6ac7faf-9a1d-4a8b-83a2-626597ff11e7.png)
 
+While Mapping
 ![Checkboxes in the forms](https://user-images.githubusercontent.com/7106251/144588337-1714d6d4-ecfa-4fd0-9bdf-3f43c5f3f090.png)
 
 **Technical Discussion**
 Issue [#760](https://github.com/kartevonmorgen/kartevonmorgen/issues/760)
+
+### Hide Checkboxes
+If there is no csv file in the public checkboxes folder (`public/projects/${project}/checkboxes/main-checkboxes.csv`) than just no checkboxes will be shown anywhere.
+
+Since 2025 you can partly hide the checkboxes by the following commands in the URL 
+* **&boxes=mapping** only show checkboxes in the mapping dialogue (edit or add new entries) and hide it while search https://dev.kartevonmorgen.org/m/main?c=42.3786%2C24.4588&z=5.00&mapColorMode=gray&typechooser=no&ratings=hide&boxes=mapping
+* **&boxes=search** hide checkboxes while mapping and only show below searchfield. https://dev.kartevonmorgen.org/m/main?c=42.3786%2C24.4588&z=5.00&mapColorMode=gray&typechooser=no&ratings=hide&boxes=search
+* show: it shows on the searching and mapping
+* hide: doesn't show anywhere
+
 
 ## Hide Type Buttons
 
